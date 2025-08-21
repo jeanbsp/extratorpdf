@@ -58,7 +58,7 @@ def extract_table_from_pdf(pdf_path):
     return all_data
 
 def main():
-    pdf_path = 'Relatorio311224_COSIT.pdf'
+    pdf_path = 'relatorio28347.pdf'
     print(f"Processando arquivo: {pdf_path}")
     
     data = extract_table_from_pdf(pdf_path)
@@ -95,7 +95,7 @@ def main():
         print("Exemplos de números patrimoniais sem valor:", registros_sem_valor['NÚMERO PATRIMONIAL'].head().tolist())
     
     # Salva o CSV
-    csv_path = 'Relatorio311224_COSIT.csv'
+    csv_path = 'relatorio28347.csv'
     df.to_csv(csv_path, index=False, encoding='utf-8-sig')
     print(f"\nDados salvos em {csv_path}")
 
